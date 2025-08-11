@@ -1,0 +1,36 @@
+public class InheritanceExample {
+
+    // Base class
+    static class Vehicle {
+        void start() {
+            System.out.println("Vehicle started");
+        }
+    }
+
+    // Derived class - Single Inheritance
+    static class Car extends Vehicle {
+        void drive() {
+            System.out.println("Car is driving");
+        }
+    }
+
+    // Derived from Car - Multilevel Inheritance
+    static class ElectricCar extends Car {
+        void charge() {
+            System.out.println("Electric car is charging");
+        }
+    }
+
+    public static void main(String[] args) {
+        // Single Inheritance
+        Car myCar = new Car();
+        myCar.start();
+        myCar.drive();
+
+        // Multilevel Inheritance
+        ElectricCar myElectric = new ElectricCar();
+        myElectric.start();
+        myElectric.drive();
+        myElectric.charge();
+    }
+}
